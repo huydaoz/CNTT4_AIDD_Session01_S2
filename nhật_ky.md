@@ -36,3 +36,5 @@ Tiêu chí xong:
 | Điểm dừng | Đọc thấy | Quyết định |
 |---|---|---|
 | Sau khi duyệt | Review xác nhận chỉ đổi `app.js`, thêm helper trong `render.js`, thêm test file mới; `renderTitle` và ba test cũ giữ nguyên. Test đạt 6/6; đầu ra app đúng tiêu chí. | Duyệt thay đổi; commit các tệp mã, test mới và nhật ký, rồi đẩy lên remote người dùng cung cấp. |
+
+Commit tính năng `3e8a492` đã được đẩy thành công lên `origin/master` của `huydaoz/CNTT4_AIDD_Session01_S2`.
